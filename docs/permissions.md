@@ -60,7 +60,7 @@ String keys, granted as a set. Absent = denied.
 | `ai.byok` | Supply your own LLM API key | **Enforced** | `/common/genai` (accept/ignore `apiKey`) |
 | `api.use` | Let analyses call external APIs via the proxy | **Enforced** | `/common/api-proxy` (+ `apis` allow-list) |
 | `crm.read` | Read CRM/ERP data via the proxy connectors | **Enforced** | `/data/*`, `/metadata/*` |
-| `data.uploadTabular` | Load CSV/Excel locally (metadata-first) | *Advisory* | client only (file stays in browser; the LLM step is gated by `ai.use`) |
+| `data.uploadTabular` | Load CSV/Excel locally (metadata-driven) | *Advisory* | client only (file stays in browser; the LLM step is gated by `ai.use`) |
 | `data.uploadOther` | Load other local files | *Advisory* | client only |
 | `analysis.runLocal` | Run a saved/existing analysis on local data (no LLM) | *Advisory* | client only (pure local execution) |
 | `analysis.share` | Export/share an analysis to a file | *Advisory* | client only (can't stop exfiltration of visible data) |

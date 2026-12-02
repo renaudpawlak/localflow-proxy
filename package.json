@@ -4,7 +4,7 @@
   "engines": {
     "node": ">=20"
   },
-  "description": "Network gateway for metadata-first AI applications — handles LLM bridging, API governance, session management, and data flow monitoring",
+  "description": "Network gateway for metadata-driven AI applications — handles LLM bridging, API governance, session management, and data flow monitoring",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {

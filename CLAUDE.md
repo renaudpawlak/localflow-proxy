@@ -1,6 +1,6 @@
 # localflow-proxy
 
-Node/Express gateway for metadata-first AI apps: LLM bridge, API governance, CRM/ERP connectors, PDF extraction, per-IP rate limiting. Part of the multi-repo `localflow/` workspace (sibling repos: core, app, console, examples). The API and config formats are documented in `README.md` — keep it current when they change.
+Node/Express gateway for metadata-driven AI apps: LLM bridge, API governance, CRM/ERP connectors, PDF extraction, per-IP rate limiting. Part of the multi-repo `localflow/` workspace (sibling repos: core, app, console, examples). The API and config formats are documented in `README.md` — keep it current when they change.
 
 ## Gotchas (non-obvious, easy to get wrong)
 - **`api-config.json` is auto-generated — never hand-edit it.** Edit `scripts/build-api-config.js`, then run `node scripts/build-api-config.js`. On the server, regenerate after pulling.

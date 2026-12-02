@@ -13,7 +13,7 @@ It serves five key purposes:
 - **Data flow monitoring** — track and audit what data enters and leaves the AI sandbox, giving operators visibility over the information boundary between the browser and external services
 
 **Related repositories:**
-- [localflow-core](https://github.com/localflow-ai/localflow-core) — the client-side metadata-first AI library
+- [localflow-core](https://github.com/localflow-ai/localflow-core) — the client-side metadata-driven AI library
 - [localflow-examples](https://github.com/localflow-ai/localflow-examples) — React and vanilla JS examples
 
 ---
@@ -34,7 +34,7 @@ It serves five key purposes:
 ## Architecture
 
 ```
-Browser (metadata-first AI app)
+Browser (metadata-driven AI app)
         │
         │  HTTPS — session token in Authorization header
         ▼
