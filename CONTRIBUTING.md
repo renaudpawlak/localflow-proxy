@@ -39,7 +39,7 @@ If you are unsure whether your contribution is free of third-party IP encumbranc
 
 ## Reporting issues
 
-Please open a [GitHub issue](https://github.com/localflow-ai/localflow-proxy/issues) and include:
+Please open a [GitHub issue](https://github.com/renaudpawlak/localflow-proxy/issues) and include:
 - Node.js and npm versions
 - The connector type (if relevant)
 - Steps to reproduce

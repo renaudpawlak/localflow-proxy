@@ -2,7 +2,7 @@
 
 > **Apache 2.0 License** — See [LICENSE](#license) at the bottom of this file.
 
-The LocalFlow Proxy is an edge or cloud service that bridges how [localflow-core](https://github.com/localflow-ai/localflow-core) accesses external data and APIs. It adds CRM/ERP connections, governed external API access, server-side edge services, and full data-flow auditability. When deployed, it becomes the single point of control for a zero-trust data boundary: every outbound call from the AI sandbox is explicitly whitelisted, authenticated, and audited — nothing leaves your network without authorization. It is the governed boundary that lets local-first analysis use remote models and APIs without giving up control of your data or keys.
+The LocalFlow Proxy is an edge or cloud service that bridges how [localflow-core](https://github.com/renaudpawlak/localflow-core) accesses external data and APIs. It adds CRM/ERP connections, governed external API access, server-side edge services, and full data-flow auditability. When deployed, it becomes the single point of control for a zero-trust data boundary: every outbound call from the AI sandbox is explicitly whitelisted, authenticated, and audited — nothing leaves your network without authorization. It is the governed boundary that lets local-first analysis use remote models and APIs without giving up control of your data or keys.
 
 It serves five key purposes:
 
@@ -13,8 +13,8 @@ It serves five key purposes:
 - **Data flow monitoring** — track and audit what data enters and leaves the AI sandbox, giving operators visibility over the information boundary between the browser and external services
 
 **Related repositories:**
-- [localflow-core](https://github.com/localflow-ai/localflow-core) — the client-side metadata-driven AI library
-- [localflow-examples](https://github.com/localflow-ai/localflow-examples) — React and vanilla JS examples
+- [localflow-core](https://github.com/renaudpawlak/localflow-core) — the client-side metadata-driven AI library
+- [localflow-examples](https://github.com/renaudpawlak/localflow-examples) — React and vanilla JS examples
 
 ---
 
@@ -84,7 +84,7 @@ All secrets — LLM keys, CRM credentials, master encryption key — live exclus
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/localflow-ai/localflow-proxy.git
+git clone https://github.com/renaudpawlak/localflow-proxy.git
 cd localflow-proxy
 npm install
 ```

@@ -65,4 +65,4 @@ Pre-1.0.0 baseline — not yet tagged.
 - **Security model** — AES-256-GCM encryption with per-org key derivation from a single master key; token-based sessions with sliding TTL; admin endpoints behind `ADMIN_TOKEN`.
 - **Production process management** via PM2 (`prod:*` npm scripts).
 
-[Unreleased]: https://github.com/localflow-ai/localflow-proxy/commits/main
+[Unreleased]: https://github.com/renaudpawlak/localflow-proxy/commits/main
